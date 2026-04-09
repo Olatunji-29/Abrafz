@@ -1,0 +1,517 @@
+/* ================== GLOBAL ANIMATIONS ================== */
+
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes glow {
+
+    0%,
+    100% {
+        box-shadow: 0 0 5px rgba(253, 162, 2, 0.3);
+    }
+
+    50% {
+        box-shadow: 0 0 15px rgba(253, 162, 2, 0.6);
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.7;
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes wiggle {
+
+    0%,
+    100% {
+        transform: rotate(-1deg);
+    }
+
+    50% {
+        transform: rotate(1deg);
+    }
+}
+
+/* ================== NAVBAR ANIMATIONS ================== */
+
+.navbar {
+    animation: slideInDown 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.navbar-brand {
+    transition: all 0.3s ease;
+    animation: slideInLeft 0.5s ease 0.1s both;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.nav-link {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: fadeIn 0.5s ease 0.2s both;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #fda202, #ff8614);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ff8614 !important;
+    transform: translateY(-2px);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+.dropdown-menu {
+    animation: slideInUp 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.dropdown-item {
+    transition: all 0.2s ease;
+    padding: 10px 16px;
+}
+
+.dropdown-item:hover {
+    transform: translateX(5px);
+    background-color: rgba(255, 134, 20, 0.1);
+}
+
+/* ================== HERO SECTION ANIMATIONS ================== */
+
+.hero-section {
+    animation: fadeIn 0.8s ease 0.2s both;
+}
+
+.hero-title {
+    animation: slideInUp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.3s both;
+}
+
+.hero-subtitle {
+    animation: slideInUp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s both;
+}
+
+.hero-btn {
+    animation: slideInUp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.5s both;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hero-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(253, 162, 2, 0.3);
+}
+
+.carousel-dot {
+    animation: slideInUp 0.6s ease 0.6s both;
+    transition: all 0.3s ease;
+}
+
+.carousel-dot.active {
+    animation: pulse 1s ease-in-out infinite;
+}
+
+/* ================== PRODUCT CARD ANIMATIONS ================== */
+
+.product-card {
+    animation: slideInUp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+}
+
+.product-card:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.product-card:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.product-card:nth-child(3) {
+    animation-delay: 0.3s;
+}
+
+.product-card:nth-child(4) {
+    animation-delay: 0.4s;
+}
+
+.product-card:nth-child(n+5) {
+    animation-delay: 0.5s;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 32px rgba(253, 162, 2, 0.2);
+}
+
+.product-image {
+    transition: all 0.4s ease;
+    overflow: hidden;
+    position: relative;
+}
+
+.product-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s ease;
+    z-index: 1;
+}
+
+.product-card:hover .product-image::before {
+    left: 100%;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.1);
+}
+
+.product-title {
+    animation: slideInUp 0.6s ease 0.3s both;
+    transition: color 0.3s ease;
+}
+
+.product-price {
+    animation: slideInUp 0.6s ease 0.4s both;
+    color: #ff8614;
+    font-weight: 700;
+}
+
+.add-to-cart-btn {
+    animation: slideInUp 0.6s ease 0.5s both;
+    background: linear-gradient(135deg, #fda202 0%, #ff8614 100%);
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.add-to-cart-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    transition: left 0.4s ease;
+}
+
+.add-to-cart-btn:hover::before {
+    left: 100%;
+}
+
+.add-to-cart-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(255, 134, 20, 0.3);
+    color: white;
+    text-decoration: none;
+}
+
+.add-to-cart-btn:active {
+    transform: scale(0.95);
+}
+
+/* ================== CART PAGE ANIMATIONS ================== */
+
+.cart-item {
+    animation: slideInLeft 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.cart-item:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transform: translateX(4px);
+}
+
+.cart-summary {
+    animation: slideInRight 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.2s both;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    border: 1px solid #e0e0e0;
+}
+
+.cart-summary:hover {
+    box-shadow: 0 12px 28px rgba(253, 162, 2, 0.15);
+    transform: translateY(-2px);
+}
+
+.quantity-controls {
+    animation: scaleIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.3s both;
+}
+
+.qty-btn {
+    transition: all 0.2s ease;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background: white;
+}
+
+.qty-btn:hover {
+    background: #fda202;
+    color: white;
+    border-color: #fda202;
+    transform: scale(1.1);
+}
+
+.qty-input {
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+.qty-input:focus {
+    border-color: #fda202;
+    box-shadow: 0 0 0 3px rgba(253, 162, 2, 0.1);
+}
+
+.remove-btn {
+    color: #dc3545;
+    transition: all 0.2s ease;
+    font-weight: 600;
+    position: relative;
+}
+
+.remove-btn:hover {
+    color: #ff6b6b;
+    transform: translateX(-2px);
+}
+
+.remove-btn::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #dc3545;
+    transition: width 0.3s ease;
+}
+
+.remove-btn:hover::after {
+    width: 100%;
+}
+
+/* ================== CHECKOUT BUTTON ANIMATIONS ================== */
+
+.checkout-btn {
+    animation: slideInUp 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s both;
+    background: linear-gradient(135deg, #fda202 0%, #ff8614 100%);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.checkout-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    transition: left 0.4s ease;
+}
+
+.checkout-btn:hover::before {
+    left: 100%;
+}
+
+.checkout-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 32px rgba(253, 162, 2, 0.3);
+    color: white;
+    text-decoration: none;
+}
+
+.checkout-btn:active {
+    transform: scale(0.98);
+}
+
+/* ================== EMPTY STATE ANIMATIONS ================== */
+
+.empty-state {
+    animation: fadeIn 0.8s ease;
+    text-align: center;
+    padding: 40px;
+}
+
+.empty-state-icon {
+    animation: float 3s ease-in-out infinite;
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+/* ================== RESPONSIVE ANIMATIONS ================== */
+
+@media (max-width: 768px) {
+    .product-card {
+        animation-delay: 0.2s;
+    }
+
+    .cart-item {
+        animation: slideInUp 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .cart-summary {
+        animation: slideInUp 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.1s both;
+    }
+}
+
+/* ================== PREFERS REDUCED MOTION ================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
